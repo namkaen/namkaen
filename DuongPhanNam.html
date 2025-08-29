@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Thông Tin Cá Nhân </title>
+    <link rel="stylesheet" href="style.css">
+  <script
+      src="https://kit.fontawesome.com/your_fontawesome_kit_id.js"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      body {
+        background-color: rgb(241, 195, 252);
+        padding: 30px;
+        color: rgb(63, 2, 2);
+       section {
+        padding: 20px;
+        margin: 20px auto;
+        width: 80%;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+          .anh{
+            border-radius: 50px;
+          }
+                nav {
+        background: #e2a658;
+        padding: 10px;
+        text-align: center;
+          }
+          .h1 {
+            margin: 1px 0 2px 0;
+          }
+          .button {
+            margin-bottom: 15px;
+            border: 10px;
+            width: 70px;
+            height: 70px;
+            padding: 15px 0 10px 0;
+            border-radius: 200px;
+          }
+          .btn_img_fb{
+            background-size: cover;
+            background-image: url(https://upload.wikimedia.org/wikipedia/commons/4/44/Facebook_Logo.png);
+          }
+          .btn_img_tt{
+            background-size: cover;
+            background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Tiktok_icon.svg/640px-Tiktok_icon.svg.png);
+          }
+          .btn_img_yt{
+            background-size: cover;
+            background-image: url(https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg);
+          }
+          .button:hover {
+            color: rgb(247, 64, 64);
+          }
+      
+      .h2 {
+        background-color : rgb(0, 0, 0);
+      }
+       table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      table,
+      th,
+      td {
+        border: 1px solid black;
+        padding: 10px;
+        text-align: center;
+      }
+    }
+    </style>
+</head>
+<body>
+  <center>
+    <h1>Dương Phan Nam</h1>
+    <p>Sinh Viên NEU</p>
+    <img class="anh" src="images/anh.jpg" width="150">
+    <p style="width: 350px;">Mình thích xem phim tiên hiệp và ảnh đại diện là nhân vật mình yêu thích nhất</p>
+  <nav>
+      <a href="#GT">Giới thiệu </a>&#124
+      <a href="#ST">Sở thích </a>&#124
+      <a href="#KN">Kỹ năng </a>&#124
+      <a href="#BTT">Bảng thông tin  </a>&#124
+      <a href="#MXH">Mạng Xã Hội </a>
+    </nav>
+    <br>
+    <section>
+      <H2 id="GT">Giới Thiệu</H2>
+      <p>Mình là Dương Phan Nam (Kaen) . Là một người con của quê hương Ba VÌ . Đam mê lập trình code và công nghệ </p>
+    </section>
+    <br>
+    <section>
+      <h3 id="ST"> Sở thích </h3>
+      <p>
+        <ul>
+          <li> Lập trình </li>
+          <li>Chơi Game </li>
+          <li> Nghe Nhạc </li>
+        </ul>
+      </p>
+    </section>
+    <br>
+    <section>
+      <h4 id="KN">Kỹ Năng </h4>
+      <p>
+        <ul>
+          <li>Làm việc nhóm</li>
+          <li>Giao tiếp</li>
+        </ul>
+      </p>
+    </section>
+    <br>
+    <section>
+      <h5 id="BTT">Bảng thông tin</h5>
+      <table>
+        <tr>
+          <th>Năm</th>
+          <th>Hoạt Động</th>
+        </tr>
+        <tr>
+          <td>2023 - 2025</td>
+          <td>Học tại NEU</td>
+        </tr>
+        <tr>
+          <td>2025</td>
+          <td>Làm việc tại cty cổ phần đầu tư Vô Vi </td>
+        </tr>
+      </table>
+    </section>
+    <br>
+    <section>
+      <h6 id="MXH"> Mạng Xã Hội </h6>  
+     <button class="button btn_img_fb" onclick="location.href = 'https://www.facebook.com/duong.phan.nam0703'" ></button>
+     <button class="button btn_img_tt" onclick="location.href = 'https://www.tiktok.com/@nam.kaen'"></button>
+     <button class="button btn_img_yt" onclick="location.href = 'https://www.youtube.com/'"></button>
+    </section>
+    <br>
+  </center>
+</body>
+</html>
